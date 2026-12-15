@@ -128,13 +128,31 @@
     recorded while the app was closed. The app's local motion
     authorization is separate from the iPhone's system permission.
   </p>
+  
   <p>
-    In this iOS configuration, device-derived step totals from this
-    integration are processed locally for walking progress.
-    Automatic uploads of those sensor totals to our backend are
-    disabled. Local motion authorization does not authorize
-    server uploads or partner sharing.
+    In the planned iOS configuration, automatic daily
+    synchronization of device-derived step totals to
+    our backend is disabled. Local motion authorization
+    alone does not authorize server uploads or partner
+    sharing.
   </p>
+  <p>
+    If you explicitly authorize a Shared Walk, your
+    walking session step count, which may include
+    device-derived steps, is transmitted to our server
+    and may be visible to your linked partner.
+    You can stop live sharing using the Shared Walk
+    switch.
+  </p>
+  <p>
+    When sharing is stopped, the app attempts to notify
+    our server. If connectivity is unavailable, live
+    activity visibility normally expires approximately
+    two minutes after the last received update.
+    Visibility expiration does not itself delete
+    stored information.
+  </p>
+
   <p>
     Manually entered steps and walking sessions you choose to save
     are separate from automatic sensor synchronization and may be
